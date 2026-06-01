@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hrithik Gopakumar - Cloud & DevOps Engineer Portfolio</title>
+    <meta name="description"
+        content="Personal portfolio of Hrithik Gopakumar, a high-performance Cloud & DevOps Engineer specializing in Kubernetes, CI/CD, automation infrastructure, and robust cloud services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Dynamic Mouse Cursor Glow Follower -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Background Grid Lines & Glowing Orbs -->
+    <div class="bg-grid-layer"></div>
+    <div class="bg-orb orb-purple"></div>
+    <div class="bg-orb orb-cyan"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="nav-container container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Hrithik<span class="logo-accent">/&gt;</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-nav">Hire Me</a>
+                <!-- Mobile Menu Button -->
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="badge-glow">
+                        <span class="pulse-dot"></span>
+                        Available for Freelance & Full-time Roles
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm Hrithik Gopakumar
+                        <span class="gradient-text">Cloud & DevOps Engineer</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I specialize in <span class="typewriter" id="typewriter"
+                            data-words='["Cloud Architecture & Automation", "Kubernetes & Orchestration", "CI/CD Deployment Pipelines", "Infrastructure as Code (IaC)"]'></span><span
+                            class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        A DevOps engineer specializing in architecting highly scalable, automated cloud infrastructure,
+                        zero-downtime deployment pipelines, and high-availability container systems.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Work</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-illustration-wrapper reveal">
+                    <div class="circle-glow-ring"></div>
+                    <div class="illustration-frame">
+                        <img src="hero_illustration.png" alt="Creative Hologram Orb Art" class="hero-img">
+                    </div>
+                </div>
+            </div>
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">My Journey & Expertise</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h3>Who I Am</h3>
+                        <p>
+                            I'm a passionate DevOps engineer dedicated to bringing stable, automated infrastructure
+                            systems to life. I look beyond the application layer to design highly available, secure, and
+                            reliable architectures.
+                        </p>
+                        <p>
+                            With extensive experience in automating build and deployment cycles, containerized
+                            environments, and cloud infrastructure scale systems, I prioritize sub-second container
+                            startups, infinite scalability, and cost-efficient cloud budgets.
+                        </p>
+
+                        <div class="about-stats">
+                            <div class="stat-box">
+                                <span class="stat-num">3+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num">15+</span>
+                                <span class="stat-label">Completed Projects</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num">99%</span>
+                                <span class="stat-label">Client Satisfaction</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-skills">
+                        <h3>Tech Stack & Tools</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <i data-lucide="cloud" class="skill-icon icon-purple"></i>
+                                <span>Cloud Infrastructure</span>
+                                <p>AWS, GCP, Terraform, OpenStack</p>
+                            </div>
+                            <div class="skill-card">
+                                <i data-lucide="server" class="skill-icon icon-cyan"></i>
+                                <span>Orchestration & Containers</span>
+                                <p>Docker, Kubernetes, Helm, Nomad</p>
+                            </div>
+                            <div class="skill-card">
+                                <i data-lucide="terminal" class="skill-icon icon-purple"></i>
+                                <span>CI/CD & Automation</span>
+                                <p>GitHub Actions, GitLab CI, Jenkins, Ansible</p>
+                            </div>
+                            <div class="skill-card">
+                                <i data-lucide="activity" class="skill-icon icon-cyan"></i>
+                                <span>Monitoring & Security</span>
+                                <p>Prometheus, Grafana, ELK Stack, Vault</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Featured Creations</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-overlay-glow"></div>
+                            <div class="project-placeholder-img proj-1-bg">
+                                <i data-lucide="server" class="project-place-icon"></i>
+                            </div>
+                            <div class="project-badges">
+                                <span class="badge">Kubernetes</span>
+                                <span class="badge">Terraform</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">CloudOps - Multi-Cluster Mesh</h3>
+                            <p class="project-desc">
+                                An automated multi-cloud cluster orchestrator running high-availability microservices
+                                across global availability zones with zero-trust Linkerd mesh network policies.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i>
+                                    <span>Code</span>
+                                </a>
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer"
+                                    class="project-link link-primary" aria-label="Live Demo">
+                                    <i data-lucide="external-link"></i>
+                                    <span>Live Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-overlay-glow"></div>
+                            <div class="project-placeholder-img proj-2-bg">
+                                <i data-lucide="git-branch" class="project-place-icon"></i>
+                            </div>
+                            <div class="project-badges">
+                                <span class="badge">GitLab CI</span>
+                                <span class="badge">Ansible</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Nexus - GitOps Pipeline Builder</h3>
+                            <p class="project-desc">
+                                A scalable GitOps continuous delivery pipeline that automates security scanning, builds
+                                Docker environments, and deploys code with zero downtime.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i>
+                                    <span>Code</span>
+                                </a>
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer"
+                                    class="project-link link-primary" aria-label="Live Demo">
+                                    <i data-lucide="external-link"></i>
+                                    <span>Live Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-overlay-glow"></div>
+                            <div class="project-placeholder-img proj-3-bg">
+                                <i data-lucide="activity" class="project-place-icon"></i>
+                            </div>
+                            <div class="project-badges">
+                                <span class="badge">Prometheus</span>
+                                <span class="badge">Grafana</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">AetherTelemetry - Live Metrics Console</h3>
+                            <p class="project-desc">
+                                A custom high-performance monitoring and log aggregation mesh that tracks cloud
+                                container health, offering real-time system visualization and instant alert routing.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i>
+                                    <span>Code</span>
+                                </a>
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer"
+                                    class="project-link link-primary" aria-label="Live Demo">
+                                    <i data-lucide="external-link"></i>
+                                    <span>Live Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Career</span>
+                    <h2 class="section-title">My Journey Timeline</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2024 - Present</span>
+                            <h3 class="timeline-role">Lead DevOps & Cloud Engineer</h3>
+                            <h4 class="timeline-company">AuraTech Studio</h4>
+                            <p class="timeline-desc">
+                                Directing core cloud infrastructure, scaling Kubernetes orchestrations, reducing AWS
+                                monthly billing by 35% through dynamic autoscaling, and maintaining 99.99% uptime of
+                                customer architectures.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2022 - 2024</span>
+                            <h3 class="timeline-role">DevOps & Automation Engineer</h3>
+                            <h4 class="timeline-company">PixelForge Labs</h4>
+                            <p class="timeline-desc">
+                                Built automated multi-stage CI/CD pipelines, migrated monolithic legacy deployments into
+                                microservices, and managed high-density container lifecycles.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2021 - 2022</span>
+                            <h3 class="timeline-role">Infrastructure Engineering Intern</h3>
+                            <h4 class="timeline-company">NovaData Systems</h4>
+                            <p class="timeline-desc">
+                                Automated routine system administration cycles using Bash and Python scripts, configured
+                                application logging alert profiles, and maintained server balances.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Build Something Grand</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-card-wrapper">
+                    <div class="contact-grid">
+                        <div class="contact-info-panel">
+                            <h3>Contact Information</h3>
+                            <p>Have an interesting project proposal, a job opening, or simply want to speak about
+                                engineering systems? Send a message and let's link up!</p>
+
+                            <div class="contact-details">
+                                <div class="detail-item">
+                                    <div class="detail-icon"><i data-lucide="mail"></i></div>
+                                    <div class="detail-text">
+                                        <span>Email Me</span>
+                                        <a href="mailto:hrithikg121@gmail.com">hrithikg121@gmail.com</a>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-icon"><i data-lucide="phone"></i></div>
+                                    <div class="detail-text">
+                                        <span>Phone Number</span>
+                                        <a href="tel:8111901402">8111901402</a>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+                                    <div class="detail-text">
+                                        <span>Location</span>
+                                        <p>Bengaluru, India</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="social-links-wrapper">
+                                <h4>Follow My Footsteps</h4>
+                                <div class="social-links">
+                                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                                        class="social-btn" aria-label="GitHub Profile">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                                        class="social-btn" aria-label="LinkedIn Profile">
+                                        <i data-lucide="linkedin"></i>
+                                    </a>
+                                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                                        class="social-btn" aria-label="Twitter Profile">
+                                        <i data-lucide="twitter"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-panel">
+                            <h3>Send Message</h3>
+                            <form id="contactForm" novalidate>
+                                <div class="form-group-row">
+                                    <div class="form-group">
+                                        <input type="text" id="name" name="name" placeholder=" " required>
+                                        <label for="name">Your Name</label>
+                                        <span class="error-msg" id="nameError">Name is required</span>
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="email" id="email" name="email" placeholder=" " required>
+                                        <label for="email">Your Email</label>
+                                        <span class="error-msg" id="emailError">Please input a valid email</span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="subject" name="subject" placeholder=" " required>
+                                    <label for="subject">Subject</label>
+                                    <span class="error-msg" id="subjectError">Subject is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                                    <label for="message">Your Message</label>
+                                    <span class="error-msg" id="messageError">Message cannot be empty</span>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+                                    <span>Send Message</span>
+                                    <i data-lucide="send" id="submitIcon"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Hrithik Gopakumar. Crafted with passion and pixel precision.</p>
+            <div class="footer-links">
+                <a href="#hero">Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="submitToast" role="alert" aria-live="assertive">
+        <i data-lucide="check-circle" class="toast-icon"></i>
+        <span id="toastMessage">Message sent successfully! ✨</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
